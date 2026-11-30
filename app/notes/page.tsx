@@ -1,4 +1,5 @@
 import Link from "next/link";
+import CreateNotes from "./CreateNotes";
 
 interface NoteItem {
   id: string;
@@ -34,6 +35,9 @@ export default async function NotesPage() {
         {notes.map((note) => (
           <Note key={note.id} note={note} />
         ))}
+      </div>
+      <div className="mt-8">
+        <CreateNotes />
       </div>
     </div>
   );
